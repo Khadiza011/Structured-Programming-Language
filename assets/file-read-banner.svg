@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10243a"/><stop offset="1" stop-color="#244b70"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a6cde9" opacity=".08"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#a6cde9"/></marker>
+  </defs>
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="44" width="56" height="4" rx="2" fill="#a6cde9"/>
+    <text x="64" y="78" font-size="16" letter-spacing="3" fill="#a6cde9">SPL / FILE HANDLING / 01</text>
+    <text x="60" y="161" font-size="78" font-weight="bold" fill="#f0f6ff">File Reading</text>
+    <text x="64" y="210" font-size="25" fill="#c4dbea">Retrieve data from existing files.</text>
+    <text x="64" y="244" font-size="25" fill="#c4dbea">Read integers and text in C.</text>
+    <path d="M64 279H580" stroke="#527b9c"/>
+    <text x="64" y="311" font-size="15" letter-spacing="2" fill="#a6cde9">OPEN / READ / DISPLAY / CLOSE</text>
+  </g>
+  <g font-family="monospace">
+    <rect x="672" y="56" width="200" height="248" rx="12" fill="#10243a" stroke="#6793b8"/>
+    <text x="692" y="86" font-size="16" fill="#a6cde9">demo.text</text>
+    <path d="M692 102H852" stroke="#527b9c"/>
+    <g font-size="26" fill="#edf6ff"><text x="704" y="144">10</text><text x="704" y="184">20</text><text x="704" y="224">30</text></g>
+    <text x="692" y="278" font-size="14" fill="#a6cde9">READ MODE: r</text>
+    <path d="M882 177H966" fill="none" stroke="#a6cde9" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="924" y="159" text-anchor="middle" font-size="13" fill="#a6cde9">fscanf()</text>
+    <rect x="978" y="86" width="240" height="188" rx="12" fill="#10243a" stroke="#6793b8"/>
+    <rect x="978" y="86" width="240" height="36" rx="12" fill="#34658a"/>
+    <text x="998" y="110" font-size="14" fill="#edf6ff">CONSOLE</text>
+    <g font-size="22" fill="#edf6ff"><text x="998" y="155">&gt; 10</text><text x="998" y="192">&gt; 20</text><text x="998" y="229">&gt; 30</text></g>
+  </g>
+</svg>
