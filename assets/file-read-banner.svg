@@ -8,7 +8,7 @@
   <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
   <g font-family="Arial, sans-serif">
     <rect x="64" y="44" width="56" height="4" rx="2" fill="#a6cde9"/>
-    <text x="64" y="78" font-size="16" letter-spacing="3" fill="#a6cde9">SPL / FILE HANDLING / 01</text>
+    <text x="64" y="78" font-size="16" letter-spacing="3" fill="#a6cde9">SPL / FILE HANDLING / FILE READ</text>
     <text x="60" y="161" font-size="78" font-weight="bold" fill="#f0f6ff">File Reading</text>
     <text x="64" y="210" font-size="25" fill="#c4dbea">Retrieve data from existing files.</text>
     <text x="64" y="244" font-size="25" fill="#c4dbea">Read integers and text in C.</text>
