@@ -9,7 +9,7 @@
 <rect width="1280" height="360" rx="20" fill="url(#dots)"/>
 <g font-family="Arial,sans-serif">
  <rect x="64" y="44" width="56" height="4" rx="2" fill="#91c4ee"/>
- <text x="64" y="78" font-size="16" letter-spacing="3" fill="#91c4ee">SPL / C PROGRAMMING</text>
+ <text x="64" y="78" font-size="16" letter-spacing="3" fill="#91c4ee">SPL / FUNCTION</text>
  <text x="60" y="162" font-size="74" font-weight="bold" fill="#f0f6ff">Functions in C</text>
  <text x="64" y="210" font-size="25" fill="#c1d9ee">Break problems into smaller tasks.</text>
  <text x="64" y="243" font-size="25" fill="#c1d9ee">Write once. Reuse with purpose.</text>
@@ -21,7 +21,17 @@
  <rect x="821" y="56" width="112" height="43" rx="8" fill="#102942" stroke="#527da2"/>
  <rect x="973" y="56" width="112" height="43" rx="8" fill="#102942" stroke="#527da2"/>
  <text x="877" y="83" font-size="21" fill="#eaf4ff">10</text><text x="1029" y="83" font-size="21" fill="#eaf4ff">20</text>
- <path d="M877 99V123H928V139 M1029 99V123H978V139" fill="none" stroke="#91c4ee" stroke-width="2" marker-end="url(#arrow)"/>
+ <path d="M877 99V123H928V139"
+      fill="none"
+      stroke="#91c4ee"
+      stroke-width="2"
+      marker-end="url(#fnarrow)"/>
+
+<path d="M1029 99V123H978V139"
+      fill="none"
+      stroke="#91c4ee"
+      stroke-width="2"
+      marker-end="url(#fnarrow)"/>
  <rect x="722" y="143" width="462" height="102" rx="12" fill="#102942" stroke="#699bc6"/>
  <text x="953" y="167" font-size="12" letter-spacing="2" fill="#91c4ee">FUNCTION DEFINITION</text>
  <text x="953" y="194" font-size="21" font-family="monospace" fill="#eaf4ff">int add(int a, int b)</text>
