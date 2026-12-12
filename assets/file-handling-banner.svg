@@ -10,7 +10,7 @@
   <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
   <g font-family="Arial, sans-serif">
     <rect x="64" y="44" width="56" height="4" rx="2" fill="#a3c9e5"/>
-    <text x="64" y="78" font-size="16" letter-spacing="3" fill="#a3c9e5">SPL / C PROGRAMMING</text>
+    <text x="64" y="78" font-size="16" letter-spacing="3" fill="#a3c9e5">SPL / FILE HANDLING</text>
     <text x="60" y="158" font-size="69" font-weight="bold" fill="#f0f6ff">File Handling</text>
     <text x="64" y="207" font-size="25" fill="#c1d9e9">Store data beyond program execution.</text>
     <text x="64" y="242" font-size="25" fill="#c1d9e9">Read, write and manage text files.</text>
